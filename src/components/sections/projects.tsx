@@ -8,8 +8,6 @@ import {
   ExternalLink,
   Users,
   TrendingUp,
-  Heart,
-  BarChart3,
   Globe,
   ChevronDown,
   ChevronUp,
@@ -20,31 +18,30 @@ import { cn } from "@/lib/utils";
 const projects = [
   {
     id: 0,
-    name: "Meal Planner",
-    tagline: "Universal meal planning solution",
+    name: "Nikah First",
+    tagline: "Modern matrimonial platform",
     description:
-      "A globally scalable app addressing universal meal planning needs with focus on convenience, health goals, and budget management.",
-    role: "Business Strategist, Founder & Full-Stack Developer",
+      "Disruptive marriage platform with free-tier access, multi-profile management, and innovative credits-based system.",
+    role: "Market Analyst, Product Strategist & Developer",
     status: "In Production",
     stack: [
       "Next.js",
       "React",
-      "Express",
-      "Node.js",
-      "ShadCN",
-      "Cloudinary",
-      "Sentry",
+      "MongoDB",
+      "Auth0",
+      "Credits System",
+      "Multi-tier Architecture",
     ],
     features: [
-      "Convenience Planning",
-      "Health & Diet Goals",
-      "Budget Management",
-      "Global Scalability",
+      "Free Tier Access",
+      "Multi-Profile Management",
+      "Credits System",
+      "Role-based Access",
     ],
-    icon: Heart,
-    gradient: "from-green-500 to-emerald-600",
-    bgColor: "bg-green-50 dark:bg-green-950/20",
-    link: "https://mealplan.pk",
+    icon: Users,
+    gradient: "from-purple-500 to-pink-600",
+    bgColor: "bg-purple-50 dark:bg-purple-950/20",
+    link: "https://nikahfirst.com",
   },
   {
     id: 1,
@@ -72,59 +69,6 @@ const projects = [
     gradient: "from-blue-500 to-cyan-600",
     bgColor: "bg-blue-50 dark:bg-blue-950/20",
     link: "https://whatprice.com.pk",
-  },
-  {
-    id: 2,
-    name: "Nikah First",
-    tagline: "Modern matrimonial platform",
-    description:
-      "Disruptive marriage platform with free-tier access, multi-profile management, and innovative credits-based system.",
-    role: "Market Analyst, Product Strategist & Developer",
-    status: "In Production",
-    stack: [
-      "Next.js",
-      "React",
-      "MongoDB",
-      "Auth0",
-      "Credits System",
-      "Multi-tier Architecture",
-    ],
-    features: [
-      "Free Tier Access",
-      "Multi-Profile Management",
-      "Credits System",
-      "Role-based Access",
-    ],
-    icon: Users,
-    gradient: "from-purple-500 to-pink-600",
-    bgColor: "bg-purple-50 dark:bg-purple-950/20",
-    link: "https://nikahfirst.com",
-  },
-  {
-    id: 3,
-    name: "Tadawul Insight",
-    tagline: "Saudi stock market community",
-    description:
-      "Specialized platform for Saudi traders with curated content, signal validation, and role-driven community features.",
-    role: "Fintech Strategist, Platform Architect & Developer",
-    status: "Coming Soon",
-    stack: [
-      "Next.js",
-      "React",
-      "Role-based Access",
-      "Content Management",
-      "Signal Validation",
-    ],
-    features: [
-      "Curated Content",
-      "Trade Signals",
-      "Community Features",
-      "Saudi Market Focus",
-    ],
-    icon: BarChart3,
-    gradient: "from-orange-500 to-red-600",
-    bgColor: "bg-orange-50 dark:bg-orange-950/20",
-    link: null,
   },
 ];
 
@@ -171,7 +115,7 @@ export function ProjectsSection() {
               </span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Four applications currently in production, each solving real-world
+              Two applications currently in production, each solving real-world
               problems with modern technology and strategic thinking.
             </p>
           </div>
